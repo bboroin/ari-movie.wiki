@@ -1,4 +1,4 @@
-### 1-1. Hero 섹션 — 평점 상위 최신 영화
+### Hero 섹션 — 평점 상위 최신 영화
 ```js
 GET /discover/movie
   ?region=KR
@@ -14,7 +14,7 @@ GET /discover/movie
 | 주요 파라미터 | `region`, `sort_by`, `primary_release_date.gte`, `vote_count.gte`, `page` |
 | 사용 필드 예시 | `id`, `title`, `overview`, `backdrop_path`, `poster_path`, `vote_average`, `release_date`, `genre_ids` |
 
-### 1-2. Trending 섹션 – 인기 영화
+### Trending 섹션 – 인기 영화
 ```js
 GET /trending/movie/{period}  // period = "day" | "week"
 ```
@@ -39,7 +39,7 @@ GET /movie/{id}  // 각 영화별 runtime 보강
 | 동작    | 트렌딩 목록 조회 후 각 영화에 대해 `/movie/{id}` 호출 → `runtime` 병합 |
 | 추가 필드 | `runtime` (실패 시 `null`)                                 |
 
-### 1-3 Upcoming 섹션 – 개봉 예정작
+### Upcoming 섹션 – 개봉 예정작
 ```js
 GET /discover/movie
   ?region=KR
@@ -57,7 +57,7 @@ GET /discover/movie
 | 주요 파라미터  | `region`, `sort_by`, `primary_release_date.gte`, `with_original_language="ko"`, `page`      |
 | 사용 필드 예시 | `id`, `title`, `release_date`, `poster_path`, `vote_average`   |
 
-### 1-4 Now Playing 섹션 – 현재 상영작
+### Now Playing 섹션 – 현재 상영작
 ```js
 GET /movie/now_playing
   ?region=KR
