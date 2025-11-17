@@ -1,6 +1,6 @@
 # TMDB API 설계 정리
 
-### 공통 클라이언트 (`client.js`)
+## 공통 클라이언트 (`client.js`)
 
 **기본 설정**
 
@@ -22,3 +22,7 @@
   - 에러 시: `TMDB {path} {status} {statusText}`
   - 응답 JSON 반환
 
+## 메인(Home) 페이지
+## 상세(Detail) 페이지
+## 검색(Search) 페이지
+## 장르(Genre) 페이지
